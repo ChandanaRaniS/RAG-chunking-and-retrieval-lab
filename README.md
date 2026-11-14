@@ -28,3 +28,6 @@ The first run downloads the selected embedding model.
 - **Claude API:** Set `ANTHROPIC_API_KEY` in the environment before launching Streamlit. In PowerShell, use `$env:ANTHROPIC_API_KEY="your-api-key"`. Alternatively, add the key to `.streamlit\secrets.toml` as `ANTHROPIC_API_KEY = "your-api-key"`.
 
 The API key is read from the environment or Streamlit secrets; do not put it in `app.py`.
+
+You can also refer to the prompt guide document which contains the prompts that were helpful for this particular project
+
