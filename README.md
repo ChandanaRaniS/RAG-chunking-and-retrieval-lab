@@ -31,3 +31,10 @@ The API key is read from the environment or Streamlit secrets; do not put it in 
 
 You can also refer to the prompt guide document which contains the prompts that were helpful for this particular project
 
+---
+
+## Contributors
+
+- [Arun R K](https://github.com/arunkadli)
+- [Chandana Rani S](https://github.com/ChandanaRaniS)
+
